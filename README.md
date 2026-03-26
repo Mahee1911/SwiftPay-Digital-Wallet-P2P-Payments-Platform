@@ -87,7 +87,7 @@ This design mirrors real-world fintech systems where payment confirmation is asy
 Clone the repository:
 
 ```bash
-git clone https://github.com/Mahee1911/swiftpay.git
+git clone https://github.com/Mahee1911/SwiftPay-Digital-Wallet-P2P-Payments-Platform.git
 cd swiftpay
 ```
 
